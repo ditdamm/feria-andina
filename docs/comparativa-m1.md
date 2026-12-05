@@ -10,7 +10,7 @@
 | Tiempo hasta una versión aceptable | 4m 34s | 5m |
 | Correcciones necesarias | Ninguna, cumplió con las instrucciones correctamente | Ninguna, cumplió con las instrucciones correctamente |
 | Tests (¿pasan? ¿cubren casos borde?) | Pasó todos los tests realizados, contempla los casos borde principales | Pasó todos los tests realizados, contempla los casos borde básicos. |
-| Fidelidad a AGENTS.md |  | Bastante, faltó lo del script Lint |
+| Fidelidad a AGENTS.md | No lo siguió por completo, añadió la dependencia typescript sin avisarme. | Bastante, pidió confirmación en todo momento. |
 
 ## Qué acepté, qué corregí y por qué
 Para la herramiente A acepté que corra los comandos necesarios, corregí el posicionamiento de las ramas ya que al momento de trabajar a veces cambiaba de rama.
